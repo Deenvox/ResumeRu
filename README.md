@@ -1,7 +1,8 @@
-# Welcome to my personal resume page
+# Добро пожаловать на мою персональную страницу!
 
-<b>My name is Denis Meleshkin and here you can find updated versions of my 
+<b>Меня зовут Денис Мелешкин. Я инженер-энергетик, специализирующийся на тепловых системах, численном моделировании и инженерном анализе. Здесь вы можете ознакомиться с актуальными версиями моего резюме и портфолио:
 
-<a href="CV_Meleshkin_Denis.pdf">Curriculum Vitae<a> and <a href="Portfolio_Meleshkin_Denis.pdf">Portfolio<a><b>
+- 📄<a href="CV_Meleshkin_Denis.pdf">Резюме<a>
+- 📁<a href="Portfolio_Meleshkin_Denis.pdf">Портфолио<a><b>
 
-Hope you will find it usefull! 
+Буду рад профессиональному общению и новым возможностям для сотрудничества!
